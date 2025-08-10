@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:2713",
+      "sslPort": 44329
+    }
+  },
+  "profiles": {
+    "OrderService.Api": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "https://localhost:9101;http://localhost:9001",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "USERS_API_URI": "http://localhost:9002",
+        "INVENTORY_API_URI": "http://localhost:9003",
+        "BROKER_URI": "activemq:tcp://localhost:61616",
+        "ORDER_PROCESSING_QUEUE_NAME": "OrderProcessing",
+        "OTEL_COLLECTOR_URI": "http://localhost:4318"
+      }
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "USERS_API_URI": "http://localhost:9002",
+        "INVENTORY_API_URI": "http://localhost:9003",
+        "BROKER_URI": "activemq:tcp://localhost:61616",
+        "ORDER_PROCESSING_QUEUE_NAME": "OrderProcessing",
+        "OTEL_COLLECTOR_URI": "http://localhost:4318"
+      }
+    }
+  }
+}
